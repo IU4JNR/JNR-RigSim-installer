@@ -3,7 +3,7 @@
  "file": "JNR_RigSim_V0.9.exe",
  "byte": 74012408,
  "sha256": "b5e69273285b48df057aebca3399daf59530fd9c9b20785c51828c327e1773ae",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/raw/file/JNR_RigSim_V0.9.exe",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.9/JNR_RigSim_V0.9.exe",
  "note": [
   "\"Aggiorna ora\" controlla anche il programma: se c'è una versione nuova la scarica, la verifica e la apre.",
   "All'avvio il tasto segnala da solo quando è uscita una versione nuova."
