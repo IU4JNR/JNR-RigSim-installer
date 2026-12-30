@@ -1,13 +1,13 @@
 {
- "versione": "0.11",
- "file": "JNR_RigSim_V0.11.exe",
- "byte": 52092480,
- "sha256": "e1d3ee2840f6d1a787d3a747065d24960950e4ed2802f141874c3a09a64dd8a3",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.11/JNR_RigSim_V0.11.exe",
+ "versione": "0.12",
+ "file": "JNR_RigSim_V0.12.exe",
+ "byte": 52208266,
+ "sha256": "9175609666e33d0c10cc4914517f7460850fa6dc551901ffda9e06b1931996ab",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.12/JNR_RigSim_V0.12.exe",
  "note": [
-  "Installer: installa il programma e crea l'icona sul desktop e nel menu Start, senza diritti di amministratore.",
-  "Tasto Update sulla barra superiore: controlla, scarica e installa la versione nuova, poi riapre il programma.",
-  "Nuova icona, una radio SDR, anche accanto al numero di versione.",
-  "\"Aggiorna ora\" riguarda solo i dati NOAA e gli elenchi. L'avvio è più rapido."
+  "Nuovi contest: CQ Bande Basse Italia (CQBB) e 40/80, con le sole stazioni italiane e le bande ammesse.",
+  "Le stazioni passano la provincia vera, da ITACalls; nel CQBB i soci MDXC aggiungono il loro numero.",
+  "CQ WW: le zone da 1 a 9 si passano senza lo zero, per esempio `5NN 5`.",
+  "\"Aggiungi elenco\" riconosce gli elenchi di province e di soci e aggiorna quelli inclusi."
  ]
 }
