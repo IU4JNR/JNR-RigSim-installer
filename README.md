@@ -6,9 +6,9 @@ Radio virtuale per allenarsi ai contest in CW, di IU4JNR. Windows 10/11 a 64 bit
 
 Si presenta ai log come un SunSDR2DX via TCI, con due ricevitori e due flussi IQ, e simula una banda in contest (CQ WW CW, CQ WPX CW, CQ Bande Basse Italia e 40/80) con propagazione ricavata dai dati NOAA. Nulla va in aria.
 
-**[Scarica JNR RigSim V0.12](https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.12/JNR_RigSim_V0.12.exe)** (circa 52 MB)
+**[Scarica JNR RigSim V0.14](https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.14/JNR_RigSim_V0.14.exe)** (circa 52 MB)
 
-Tutte le versioni sono nelle [Release](https://github.com/IU4JNR/JNR-RigSim-installer/releases). Impronta SHA-256 della V0.12: `9175609666e33d0c10cc4914517f7460850fa6dc551901ffda9e06b1931996ab`
+Tutte le versioni sono nelle [Release](https://github.com/IU4JNR/JNR-RigSim-installer/releases). Impronta SHA-256 della V0.14: `8700c08421cbc2713141d966292474a28e65d9d8f85a1414f9e23fa54556c0c5`
 
 Chi ha già JNR RigSim può aggiornarlo dalla barra superiore, con il tasto **Update** (nelle versioni 0.9 e 0.10 si chiama **Aggiorna ora**).
 
