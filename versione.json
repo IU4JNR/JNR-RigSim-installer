@@ -1,13 +1,11 @@
 {
- "versione": "0.12",
- "file": "JNR_RigSim_V0.12.exe",
- "byte": 52208266,
- "sha256": "9175609666e33d0c10cc4914517f7460850fa6dc551901ffda9e06b1931996ab",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.12/JNR_RigSim_V0.12.exe",
+ "versione": "0.14",
+ "file": "JNR_RigSim_V0.14.exe",
+ "byte": 52201387,
+ "sha256": "8700c08421cbc2713141d966292474a28e65d9d8f85a1414f9e23fa54556c0c5",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.14/JNR_RigSim_V0.14.exe",
  "note": [
-  "Nuovi contest: CQ Bande Basse Italia (CQBB) e 40/80, con le sole stazioni italiane e le bande ammesse.",
-  "Le stazioni passano la provincia vera, da ITACalls; nel CQBB i soci MDXC aggiungono il loro numero.",
-  "CQ WW: le zone da 1 a 9 si passano senza lo zero, per esempio `5NN 5`.",
-  "\"Aggiungi elenco\" riconosce gli elenchi di province e di soci e aggiorna quelli inclusi."
+  "Molto meno ritardo tra il comando del log e il tuo segnale in cuffia: da circa 250 a circa 100 ms. L'autoascolto ha un'uscita audio tutta sua, più rapida.",
+  "Il tasto del log aspetta 40 ms invece di 70; se il PC è in affanno l'attesa si allunga da sola, per non rovinare punti e linee."
  ]
 }
