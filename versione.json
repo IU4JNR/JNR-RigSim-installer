@@ -1,11 +1,14 @@
 {
- "versione": "0.9",
- "file": "JNR_RigSim_V0.9.exe",
- "byte": 74012408,
- "sha256": "b5e69273285b48df057aebca3399daf59530fd9c9b20785c51828c327e1773ae",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.9/JNR_RigSim_V0.9.exe",
+ "versione": "0.10",
+ "file": "JNR_RigSim_V0.10.exe",
+ "byte": 74018118,
+ "sha256": "d52601ad74537acc344b5a2609cafc1d9027d99835ebfea8037cdec12c157837",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.10/JNR_RigSim_V0.10.exe",
  "note": [
-  "\"Aggiorna ora\" controlla anche il programma: se c'è una versione nuova la scarica, la verifica e la apre.",
-  "All'avvio il tasto segnala da solo quando è uscita una versione nuova."
+  "RIT per ogni ricevitore: sposta solo l'ascolto. Con \"manopola\" lo regola l'E-Coder.",
+  "Filtri da 50 a 2000 Hz, anche con un valore scritto a mano, con Shift; i bordi si trascinano sul panorama.",
+  "NR, riduzione del rumore: Leggero, Medio, Forte.",
+  "Ingrandendo il panorama o girando la manopola il VFO resta sempre visibile.",
+  "RIT, filtri e NR rispondono anche ai comandi TCI del log."
  ]
 }
