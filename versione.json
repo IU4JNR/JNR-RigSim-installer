@@ -1,14 +1,13 @@
 {
- "versione": "0.10",
- "file": "JNR_RigSim_V0.10.exe",
- "byte": 74018118,
- "sha256": "d52601ad74537acc344b5a2609cafc1d9027d99835ebfea8037cdec12c157837",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.10/JNR_RigSim_V0.10.exe",
+ "versione": "0.11",
+ "file": "JNR_RigSim_V0.11.exe",
+ "byte": 52092480,
+ "sha256": "e1d3ee2840f6d1a787d3a747065d24960950e4ed2802f141874c3a09a64dd8a3",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.11/JNR_RigSim_V0.11.exe",
  "note": [
-  "RIT per ogni ricevitore: sposta solo l'ascolto. Con \"manopola\" lo regola l'E-Coder.",
-  "Filtri da 50 a 2000 Hz, anche con un valore scritto a mano, con Shift; i bordi si trascinano sul panorama.",
-  "NR, riduzione del rumore: Leggero, Medio, Forte.",
-  "Ingrandendo il panorama o girando la manopola il VFO resta sempre visibile.",
-  "RIT, filtri e NR rispondono anche ai comandi TCI del log."
+  "Installer: installa il programma e crea l'icona sul desktop e nel menu Start, senza diritti di amministratore.",
+  "Tasto Update sulla barra superiore: controlla, scarica e installa la versione nuova, poi riapre il programma.",
+  "Nuova icona, una radio SDR, anche accanto al numero di versione.",
+  "\"Aggiorna ora\" riguarda solo i dati NOAA e gli elenchi. L'avvio è più rapido."
  ]
 }
