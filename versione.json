@@ -1,19 +1,17 @@
 {
- "versione": "0.16",
- "file": "JNR_RigSim_V0.16.exe",
- "byte": 52886182,
- "sha256": "bf274b49b31c8c63bbe9abe27f210317251d1f327fdf4f452e2faf4becef4252",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.16/JNR_RigSim_V0.16.exe",
+ "versione": "0.17",
+ "file": "JNR_RigSim_V0.17.exe",
+ "byte": 52906160,
+ "sha256": "5f79c7e25fd8e249ab47c4b18669d8f5ac40c42d23af9851635d0f38a5c4c657",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.17/JNR_RigSim_V0.17.exe",
  "note": [
-  "Propagazione calcolata con VOACAP, incluso nel programma. Con \"Abilita Propagazione reale\" è quella tipica per la fase del ciclo solare, il mese e l'ora dal tuo locatore, più i disturbi del giorno. Senza spunta scegli tu le condizioni.",
-  "Menu Impostazioni: nominativo, locatore, potenza, lingua e porta TCI, E-Coder, Test Macro e Log TCI. Le macro di prova e la scheda TCI si sono spostate qui.",
-  "Programma e installer in italiano o in inglese. La lingua si cambia anche dopo, dalle Impostazioni.",
-  "Menu Aiuto con la guida alle funzioni (F1) e le novità, mostrate anche al primo avvio di ogni versione."
+  "Segnali FT8 da 1840, 3573, 7074, 14074, 21074 e 28074 kHz, a turni di 15 secondi e secondo la propagazione. Sono di contorno: non rispondono e non si decodificano. Si spengono dalla scheda Contest.",
+  "Numero di stazioni automatico: lo decide la propagazione, banda per banda. Se muovi il cursore torni in manuale.",
+  "Modo di ricezione CW, USB o LSB accanto al filtro, anche dal log. La trasmissione resta in CW."
  ],
  "note_en": [
-  "Propagation is calculated with VOACAP, included in the program. With \"Enable real propagation\" it is the typical one for the phase of the solar cycle, the month and the time at your locator, plus today's disturbances. Unticked, you choose the conditions.",
-  "Settings menu: callsign, locator, power, language and TCI port, E-Coder, Test macros and TCI log. The test macros and the TCI tab have moved here.",
-  "Program and installer in Italian or English. You can also change the language later, in Settings.",
-  "Help menu with the user guide (F1) and the release notes, also shown the first time each version starts."
+  "FT8 signals from 1840, 3573, 7074, 14074, 21074 and 28074 kHz, in 15-second turns and following propagation. They are background: they do not answer and cannot be decoded. You can turn them off in the Contest tab.",
+  "Automatic number of stations: propagation decides it, band by band. Move the slider to go back to manual.",
+  "CW, USB or LSB reception mode next to the filter, also from the log. Transmission stays in CW."
  ]
 }
