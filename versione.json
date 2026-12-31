@@ -1,10 +1,19 @@
 {
- "versione": "0.15",
- "file": "JNR_RigSim_V0.15.exe",
- "byte": 52218000,
- "sha256": "15886fbe40d2cb73f33f1849d537a42a27110073355f21fe8a3c5913ab9bdef9",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.15/JNR_RigSim_V0.15.exe",
+ "versione": "0.16",
+ "file": "JNR_RigSim_V0.16.exe",
+ "byte": 52886182,
+ "sha256": "bf274b49b31c8c63bbe9abe27f210317251d1f327fdf4f452e2faf4becef4252",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.16/JNR_RigSim_V0.16.exe",
  "note": [
-  "Tazzina \"Buy me a coffee\" a destra nella barra superiore: apre la pagina PayPal di IU4JNR. È facoltativa, il programma resta gratuito e completo."
+  "Propagazione calcolata con VOACAP, incluso nel programma. Con \"Abilita Propagazione reale\" è quella tipica per la fase del ciclo solare, il mese e l'ora dal tuo locatore, più i disturbi del giorno. Senza spunta scegli tu le condizioni.",
+  "Menu Impostazioni: nominativo, locatore, potenza, lingua e porta TCI, E-Coder, Test Macro e Log TCI. Le macro di prova e la scheda TCI si sono spostate qui.",
+  "Programma e installer in italiano o in inglese. La lingua si cambia anche dopo, dalle Impostazioni.",
+  "Menu Aiuto con la guida alle funzioni (F1) e le novità, mostrate anche al primo avvio di ogni versione."
+ ],
+ "note_en": [
+  "Propagation is calculated with VOACAP, included in the program. With \"Enable real propagation\" it is the typical one for the phase of the solar cycle, the month and the time at your locator, plus today's disturbances. Unticked, you choose the conditions.",
+  "Settings menu: callsign, locator, power, language and TCI port, E-Coder, Test macros and TCI log. The test macros and the TCI tab have moved here.",
+  "Program and installer in Italian or English. You can also change the language later, in Settings.",
+  "Help menu with the user guide (F1) and the release notes, also shown the first time each version starts."
  ]
 }
