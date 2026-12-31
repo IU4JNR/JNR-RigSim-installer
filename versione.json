@@ -1,11 +1,10 @@
 {
- "versione": "0.14",
- "file": "JNR_RigSim_V0.14.exe",
- "byte": 52201387,
- "sha256": "8700c08421cbc2713141d966292474a28e65d9d8f85a1414f9e23fa54556c0c5",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.14/JNR_RigSim_V0.14.exe",
+ "versione": "0.15",
+ "file": "JNR_RigSim_V0.15.exe",
+ "byte": 52218000,
+ "sha256": "15886fbe40d2cb73f33f1849d537a42a27110073355f21fe8a3c5913ab9bdef9",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.15/JNR_RigSim_V0.15.exe",
  "note": [
-  "Molto meno ritardo tra il comando del log e il tuo segnale in cuffia: da circa 250 a circa 100 ms. L'autoascolto ha un'uscita audio tutta sua, più rapida.",
-  "Il tasto del log aspetta 40 ms invece di 70; se il PC è in affanno l'attesa si allunga da sola, per non rovinare punti e linee."
+  "Tazzina \"Buy me a coffee\" a destra nella barra superiore: apre la pagina PayPal di IU4JNR. È facoltativa, il programma resta gratuito e completo."
  ]
 }
