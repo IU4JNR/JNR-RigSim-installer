@@ -1,13 +1,17 @@
 {
- "versione": "0.19",
- "file": "JNR_RigSim_V0.19.exe",
- "byte": 52937455,
- "sha256": "672d2a06a4d5723d6b721981e9c13447767d38454026e489e9e304473945bd32",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.19/JNR_RigSim_V0.19.exe",
+ "versione": "0.20",
+ "file": "JNR_RigSim_V0.20.exe",
+ "byte": 53073504,
+ "sha256": "2daa735a8cd2c6fd0fd8d8b39a0eba19b68c82d0703e36ccc0fec313de1235c7",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.20/JNR_RigSim_V0.20.exe",
  "note": [
-  "RTTY, in Run: chi ti ha chiamato aspetta che il tuo testo sia stato letto. Prima, subito dopo il tuo scambio, poteva andarsene o richiamarti invece di mandarti il suo."
+  "FlexRadio simulato con l'API SmartSDR, per provare i log che usano FlexRadio: due slice, macro CW, PTT, spot, DAX IQ e DAX audio. Si accende da Impostazioni.",
+  "Manopola FlexControl via USB: sintonia, RIT, blocco e scelta del ricevitore. Viene riconosciuta da sola.",
+  "Nuovo logo."
  ],
  "note_en": [
-  "RTTY, when running: the station that called you waits until your text has been read. Before, right after your exchange, it could leave or call you again instead of sending its own."
+  "Simulated FlexRadio with the SmartSDR API, to test logs that use FlexRadio: two slices, CW macros, PTT, spots, DAX IQ and DAX audio. Turn it on in Settings.",
+  "FlexControl knob over USB: tuning, RIT, lock and receiver choice. It is recognised by itself.",
+  "New logo."
  ]
 }
