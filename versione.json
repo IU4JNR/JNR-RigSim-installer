@@ -1,17 +1,19 @@
 {
- "versione": "0.17",
- "file": "JNR_RigSim_V0.17.exe",
- "byte": 52906160,
- "sha256": "5f79c7e25fd8e249ab47c4b18669d8f5ac40c42d23af9851635d0f38a5c4c657",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.17/JNR_RigSim_V0.17.exe",
+ "versione": "0.18",
+ "file": "JNR_RigSim_V0.18.exe",
+ "byte": 52940905,
+ "sha256": "55a378373956edb4a2947e3cb30fc2bfe604bfb3586f52485f3816953fd2d414",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.18/JNR_RigSim_V0.18.exe",
  "note": [
-  "Segnali FT8 da 1840, 3573, 7074, 14074, 21074 e 28074 kHz, a turni di 15 secondi e secondo la propagazione. Sono di contorno: non rispondono e non si decodificano. Si spengono dalla scheda Contest.",
-  "Numero di stazioni automatico: lo decide la propagazione, banda per banda. Se muovi il cursore torni in manuale.",
-  "Modo di ricezione CW, USB o LSB accanto al filtro, anche dal log. La trasmissione resta in CW."
+  "RTTY: due contest nuovi, ARRL RTTY Roundup e CQ WPX RTTY, con stazioni a 45,45 baud e 170 Hz che chiamano, rispondono e fanno QSO con te.",
+  "Trasmissione RTTY dal log, con l'audio via TCI oppure da un cavo audio virtuale, come con MMTTY. Le stazioni rispondono solo se i toni sono corretti.",
+  "Finestra \"RTTY: cavi audio e verifica\": mostra che cosa hai trasmesso davvero, con toni, velocità, errori e livello, e il testo esatto delle stazioni da confrontare con il decoder.",
+  "Modo RTTY accanto al filtro: un clic sul segnale porta i toni a 2125 e 2295 Hz."
  ],
  "note_en": [
-  "FT8 signals from 1840, 3573, 7074, 14074, 21074 and 28074 kHz, in 15-second turns and following propagation. They are background: they do not answer and cannot be decoded. You can turn them off in the Contest tab.",
-  "Automatic number of stations: propagation decides it, band by band. Move the slider to go back to manual.",
-  "CW, USB or LSB reception mode next to the filter, also from the log. Transmission stays in CW."
+  "RTTY: two new contests, ARRL RTTY Roundup and CQ WPX RTTY, with stations at 45.45 baud and 170 Hz that call, answer and work you.",
+  "RTTY transmission from the log, with audio over TCI or from a virtual audio cable, as with MMTTY. Stations answer only if the tones are correct.",
+  "\"RTTY: audio cables and check\" window: it shows what you really transmitted, with tones, speed, errors and level, and the exact text of the stations to compare with the decoder.",
+  "RTTY mode next to the filter: a click on the signal puts the tones at 2125 and 2295 Hz."
  ]
 }
