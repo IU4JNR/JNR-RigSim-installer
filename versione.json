@@ -1,19 +1,13 @@
 {
- "versione": "0.18",
- "file": "JNR_RigSim_V0.18.exe",
- "byte": 52940905,
- "sha256": "55a378373956edb4a2947e3cb30fc2bfe604bfb3586f52485f3816953fd2d414",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.18/JNR_RigSim_V0.18.exe",
+ "versione": "0.19",
+ "file": "JNR_RigSim_V0.19.exe",
+ "byte": 52937455,
+ "sha256": "672d2a06a4d5723d6b721981e9c13447767d38454026e489e9e304473945bd32",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.19/JNR_RigSim_V0.19.exe",
  "note": [
-  "RTTY: due contest nuovi, ARRL RTTY Roundup e CQ WPX RTTY, con stazioni a 45,45 baud e 170 Hz che chiamano, rispondono e fanno QSO con te.",
-  "Trasmissione RTTY dal log, con l'audio via TCI oppure da un cavo audio virtuale, come con MMTTY. Le stazioni rispondono solo se i toni sono corretti.",
-  "Finestra \"RTTY: cavi audio e verifica\": mostra che cosa hai trasmesso davvero, con toni, velocità, errori e livello, e il testo esatto delle stazioni da confrontare con il decoder.",
-  "Modo RTTY accanto al filtro: un clic sul segnale porta i toni a 2125 e 2295 Hz."
+  "RTTY, in Run: chi ti ha chiamato aspetta che il tuo testo sia stato letto. Prima, subito dopo il tuo scambio, poteva andarsene o richiamarti invece di mandarti il suo."
  ],
  "note_en": [
-  "RTTY: two new contests, ARRL RTTY Roundup and CQ WPX RTTY, with stations at 45.45 baud and 170 Hz that call, answer and work you.",
-  "RTTY transmission from the log, with audio over TCI or from a virtual audio cable, as with MMTTY. Stations answer only if the tones are correct.",
-  "\"RTTY: audio cables and check\" window: it shows what you really transmitted, with tones, speed, errors and level, and the exact text of the stations to compare with the decoder.",
-  "RTTY mode next to the filter: a click on the signal puts the tones at 2125 and 2295 Hz."
+  "RTTY, when running: the station that called you waits until your text has been read. Before, right after your exchange, it could leave or call you again instead of sending its own."
  ]
 }
