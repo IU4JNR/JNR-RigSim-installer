@@ -1,17 +1,13 @@
 {
- "versione": "0.20",
- "file": "JNR_RigSim_V0.20.exe",
- "byte": 53073504,
- "sha256": "2daa735a8cd2c6fd0fd8d8b39a0eba19b68c82d0703e36ccc0fec313de1235c7",
- "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.20/JNR_RigSim_V0.20.exe",
+ "versione": "0.21",
+ "file": "JNR_RigSim_V0.21.exe",
+ "byte": 53081719,
+ "sha256": "6aa2502d928c324095c5dbef9abf58b8271a8386ae17ded106b1c9b12ee5c190",
+ "url": "https://github.com/IU4JNR/JNR-RigSim-installer/releases/download/V0.21/JNR_RigSim_V0.21.exe",
  "note": [
-  "FlexRadio simulato con l'API SmartSDR, per provare i log che usano FlexRadio: due slice, macro CW, PTT, spot, DAX IQ e DAX audio. Si accende da Impostazioni.",
-  "Manopola FlexControl via USB: sintonia, RIT, blocco e scelta del ricevitore. Viene riconosciuta da sola.",
-  "Nuovo logo."
+  "Nuovo contest WW PMC, parte in CW. Le stazioni vicine a una delle 120 città Messaggere di Pace mandano la sigla della città, le altre la zona CQ. Chi compare nelle classifiche 2025 e 2026 manda la sua sigla vera."
  ],
  "note_en": [
-  "Simulated FlexRadio with the SmartSDR API, to test logs that use FlexRadio: two slices, CW macros, PTT, spots, DAX IQ and DAX audio. Turn it on in Settings.",
-  "FlexControl knob over USB: tuning, RIT, lock and receiver choice. It is recognised by itself.",
-  "New logo."
+  "New WW PMC contest, CW part. Stations near one of the 120 Peace Messenger Cities send the city code, the others the CQ zone. Stations listed in the 2025 and 2026 results send their real code."
  ]
 }
